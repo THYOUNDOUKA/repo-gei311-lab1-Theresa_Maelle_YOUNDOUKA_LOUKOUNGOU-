@@ -1,0 +1,9 @@
+*   73b6946 (HEAD -> main, origin/main, origin/HEAD) Merge: contributions de B (Lab 1)
+|\  
+| * 0b18119 (origin/repo-gei311-lab1-Theresa_Maelle_YOUNDOUKA_LOUKOUNGOU-Dev_Eliel_Kone, repo-gei311-lab1-Theresa_Maelle_YOUNDOUKA_LOUKOUNGOU-Dev_Eliel_Kone) B: corrige  fusionne le contenu dans Dossier_A/textA.txt et supprime Dossier_A/text_A.txt
+| * 2cc5422 B: ajout de la ligne de collaboration dans textA.txt
+| * 30ffecc chore: ignore le dépôt d'Eliel imbriqué
+| * b586099 B: ajout de Dossier_B/textB.txt
+|/  
+* f939c51 (origin/repo-gei311-lab1-Eliel_Kone-Dev_Theresa_Maelle_YOUNDOUKA_LOUKOUNGOU, repo-gei311-lab1-Eliel_Kone-Dev_Theresa_Maelle_YOUNDOUKA_LOUKOUNGOU) A: ajout de Dossier_A et textA.txt
+* d3f14ef Create essaie
